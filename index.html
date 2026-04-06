@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sergio Martín Villar - Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="btn-tema" class="btn-tema">🌙 Modo Oscuro</button>
+
+    <header>
+        <img src="perfil.png" alt="Foto de Sergio Martín Villar" class="foto-perfil">
+        <h1>Sergio Martín Villar</h1>
+        <p>Profesional IT | Soporte Técnico | Data Analytics</p>
+    </header>
+
+    <main>
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <p>¡Hola! Soy Sergio Martín Villar. Soy una persona curiosa por naturaleza, de esas que disfrutan entendiendo cómo funcionan las cosas por debajo del capó y buscando siempre la forma de optimizarlas. Mi paso por atención al cliente y soporte técnico me enseñó el valor de saber escuchar y resolver incidentes con agilidad. Hoy me encuentro cursando la Tecnicatura en Programación y potenciando mi perfil con herramientas como Python, Power BI y SQL. Mi trayectoria previa me dio una gran disciplina y capacidad para trabajar bajo presión, pero para mí el código y los sistemas son mi verdadero medio; lo que realmente me apasiona es usarlos para resolver problemas complejos de forma efectiva.</p>
+        </section>
+
+        <section id="experiencia">
+            <h2>Experiencia Destacada</h2>
+            
+            <div class="trabajo">
+                <h3>Agente de Soporte Técnico y Atención al Cliente | Cat Technologies</h3>
+                <p><em>Septiembre 2025 - Diciembre 2025</em></p>
+                <ul>
+                    <li>Brindé soporte técnico de nivel 1 y 2 para usuarios, gestionando un promedio de 40 incidentes diarios.</li>
+                    <li>Realicé diagnóstico y monitoreo remoto de equipos y configuré dispositivos de red.</li>
+                    <li>Alcancé una tasa de resolución en la primera llamada superior al 85%.</li>
+                </ul>
+            </div>
+
+            <div class="trabajo">
+                <h3>Experiencia Operativa y Control de Gestión | Diversas Empresas</h3>
+                <p><em>2010 - 2025</em></p>
+                <ul>
+                    <li>Amplia trayectoria en roles de control logístico, seguridad patrimonial y prevención de pérdidas.</li>
+                    <li>Desarrollo de una fuerte capacidad organizativa, atención al detalle y resolución de incidentes en entornos de alta exigencia.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="proyectos">
+            <h2>Proyectos y Portafolio</h2>
+            <div class="trabajo">
+                <h3>Análisis de Datos con Python (En desarrollo)</h3>
+                <p>Actualmente me encuentro desarrollando notebooks interactivos en <strong>Google Colab</strong> para demostrar la extracción, limpieza y visualización de datos, aplicando los conocimientos adquiridos en mis estudios recientes.</p>
+            </div>
+        </section>
+
+        <section id="educacion">
+            <h2>Educación y Certificaciones</h2>
+            <ul>
+                <li><strong>Tecnicatura en Programación (En curso)</strong> - UTN Avellaneda (2023 - Actualidad)</li>
+                <li><strong>Data Analytics con Python</strong> - Talento Tech, GCBA (2025)</li>
+                <li><strong>Power BI</strong> - Talento Tech, GCBA (2026)</li>
+            </ul>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades Técnicas</h2>
+            <ul>
+                <li><strong>Desarrollo y Web:</strong> C, C++, C#, JavaScript, HTML, CSS.</li>
+                <li><strong>Bases de Datos y Análisis:</strong> SQL, Python, Power BI, Excel avanzado.</li>
+                <li><strong>Infraestructura y Soporte:</strong> Diagnóstico/reparación de hardware, administración de redes (LAN/Wi-Fi).</li>
+                <li><strong>Sistemas Operativos:</strong> Linux (avanzado), Windows.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Contacto y Redes</h2>
+        <p>📍 Buenos Aires, Argentina</p>
+        <p>📞 1139461391</p>
+        <p>✉️ <a href="mailto:villarmartin040@gmail.com">villarmartin040@gmail.com</a></p>
+        
+        <div class="redes">
+            <a href="https://www.linkedin.com/in/sergio-martin-villar-227a61374/" target="_blank" class="boton-red">LinkedIn</a>
+            <a href="https://github.com/smvrock" target="_blank" class="boton-red">GitHub</a>
+        </div>
+
+        <br>
+        <a href="Sergio Martín Villar - 2026.pdf" target="_blank" class="boton-cv">Descargar CV Completo</a>
+    </footer>
+
+    <script>
+        const btnTema = document.getElementById('btn-tema');
+        const body = document.body;
+
+        btnTema.addEventListener('click', () => {
+            body.classList.toggle('modo-oscuro');
+            
+            if (body.classList.contains('modo-oscuro')) {
+                btnTema.textContent = '☀️ Modo Claro';
+            } else {
+                btnTema.textContent = '🌙 Modo Oscuro';
+            }
+        });
+    </script>
+
+</body>
+</html>
